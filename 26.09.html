@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .para1{font-size: larger;margin-bottom: 35px;background-color: aquamarine;}
+        .para2{color: red;}
+         a:link{
+            color: pink;
+        }
+         a:visited{
+            color: rgb(204, 169, 28);
+         }
+
+         a:hover{
+            color: black;background-color:greenyellow;font-size: xx-large;
+         } 
+         a:active{
+            background-color: gold;
+          } 
+        input:focus{outline:dashed;
+            color:brown; background-color: deeppink;
+        }
+        p::before{
+            content:"yes";
+            color: blue;
+        }
+        p::after{
+            content:"no";
+            color:brown;
+        }
+    </style>
+</head>
+<body>
+    <p class = "para1">only style is applied</p>
+    <p class ="para1 para2">two classes styles are applied</p>
+    <br><br><br>
+    <a href="https://www.chitkara.edu.in/login">Chitkara</a><br><br>
+    <a href="https://www.linked.com" target="_blank">LINKED</a><br><br>
+    <form>
+       F Name <input type="text"><br><br>
+       L Name <input type="text">
+    </form>
+</body>
+</html>

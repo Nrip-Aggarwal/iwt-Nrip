@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 300px;
+            margin:px;
+            width: 300px;
+            background-color: red;
+            border: 2px solid black;
+            animation-name: beat;
+            animation-duration: 5s;
+            animation-iteration-count:infinite;
+            /* animation-delay: 2s; */
+            /* animation-direction: reverse; */
+            border-radius: 5%;
+            position:relative;
+        }
+        @keyframes ani{
+            0%{background-color:red;}
+            25%{background-color: orangered;}
+            50%{background-color: yellow;}
+            75%{background-color: hotpink;}
+            100%{background-color: pink;}
+        }
+        @keyframes beat{
+            0%{transform: rotate(-9deg) scale(0.8);background-color:red;}
+            17%{transform: rotate(-3deg) scale(1);background-color:orange;}
+            34%{transform: rotate(3deg) scale(1.2);background-color:yellow;}
+            51%{transform: rotate(9deg) scale(1.4);background-color:pink;}
+            68%{transform: rotate(3deg) scale(1.2);background-color:hotpink;}
+            85%{transform: rotate(-3deg) scale(1);background-color:violet;}
+            100%{transform: rotate(-9deg) scale(0.8);background-color:purple;}
+        }
+        @keyframes ball{
+            0%{transform:translate(0px,0px);background-color:red;}
+            20%{transform:translate(400px,400px);background-color:yellow;}
+            40%{transform:translate(600px,0px);background-color:hotpink;}
+            60%{transform:translate(800px,400px);background-color:blue;}
+            80%{transform:translate(1200px,0px);background-color:green;}
+        }
+        @keyframes ball1{
+            0%{transform:translate(0px,0px);}
+            25%{transform:translate(1200px,0px);}
+            50%{transform:translate(1200px,400px);}
+            75%{transform:translate(0px,400px);}
+}
+        
+
+    </style>
+</head>
+<body >
+    <div>
+
+    </div>
+</body>
+</html>
